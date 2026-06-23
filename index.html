@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Studio Pro</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  color: #fff;
+  background: radial-gradient(circle at 30% 20%, #FF3B3B 0%, #8B0E2A 40%, #0F0B14 90%);
+  min-height: 100vh;
+  padding: 60px 24px;
+  text-align: center;
+}
+.wrap { max-width: 720px; margin: 0 auto; }
+.icon {
+  width: 128px; height: 128px; border-radius: 28px;
+  background: radial-gradient(circle, #ff7070 0%, #FF3B3B 60%);
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-bottom: 28px;
+  box-shadow: 0 12px 40px rgba(255,59,59,0.45);
+}
+.icon::after {
+  content: ""; width: 56px; height: 80px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, #fff, #ffd0d0);
+}
+h1 { font-size: 44px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 6px; }
+.sub { font-size: 14px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 28px; }
+.tag { font-size: 20px; color: rgba(255,255,255,0.85); line-height: 1.5; margin-bottom: 40px; }
+.links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-block; padding: 12px 22px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.18);
+  color: #fff; text-decoration: none;
+  border-radius: 999px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.btn:hover { background: rgba(255,255,255,0.18); }
+.btn.primary {
+  background: #fff; color: #8B0E2A; border-color: #fff;
+}
+.footer { margin-top: 80px; font-size: 13px; color: rgba(255,255,255,0.45); }
+.footer a { color: rgba(255,255,255,0.75); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="icon"></div>
+  <h1>Voice Studio Pro</h1>
+  <p class="sub">Studio-quality voice recorder</p>
+  <p class="tag">Record in 24-bit WAV. Trim and turn it into a ringtone. Capture from your Apple Watch.<br>100% free. No ads. No subscriptions. Ever.</p>
+  <div class="links">
+    <a class="btn" href="./privacy.html">Privacy</a>
+    <a class="btn" href="./support.html">Support</a>
+  </div>
+  <p class="footer">Made by <a href="mailto:abirkan.aksoy@gmail.com">Birkan Aksoy</a></p>
+</div>
+</body>
+</html>
